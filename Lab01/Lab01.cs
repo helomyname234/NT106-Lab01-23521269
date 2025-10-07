@@ -19,8 +19,10 @@ namespace Lab01
 
         private void button2_Click(object sender, EventArgs e)
         {
+
             Lab01_Bai02 fr = new Lab01_Bai02();
             fr.Show();
+            
         }
 
         private void button3_Click(object sender, EventArgs e)
